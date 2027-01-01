@@ -23,7 +23,7 @@
 
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: November 2026</p>
+  <p class="updated">Last updated: January 2027</p>
 
   <section>
     <h2>0. Who is responsible for your data</h2>
@@ -35,10 +35,12 @@
     <h2>1. Information we collect</h2>
     <p>When you use FoodRanker we collect:</p>
     <ul>
-      <li>Your Google account details (name, email address and profile photo) when you sign in.</li>
+      <li>Your account details: name, email address and profile photo if you sign in with Google; name, email and password if you register by email. Firebase handles the password and we cannot see it.</li>
+      <li>Anything you add to your profile, such as your city, a description or your website.</li>
       <li>Photos of dishes that you choose to upload.</li>
       <li>Ratings, comments and the name and address of the venue you enter when posting a dish.</li>
-      <li>Your approximate or precise location, only if you grant permission and only while you are searching for nearby venues (see point 2).</li>
+      <li>Your activity in the app: likes, who you follow, saved dishes, lists, invitations, reports and blocked users.</li>
+      <li>Your approximate or precise location, only if you grant permission and only at the moments explained in point 2.</li>
       <li>A device identifier so we can send you notifications (Firebase Cloud Messaging token).</li>
       <li>Your device language, so we can write notifications in it.</li>
       <li>Usage and diagnostic data: screens visited, basic events and crash reports.</li>
@@ -47,11 +49,18 @@
 
   <section>
     <h2>2. Location</h2>
-    <p>FoodRanker asks for location permission for one purpose only: to find the venues near you when you post a dish, so you do not have to type the address by hand.</p>
+    <p>FoodRanker uses your location for three things:</p>
+    <ul>
+      <li>Finding the venues near you when you post a dish, so you do not have to type the address by hand.</li>
+      <li>Showing you dishes already rated near you.</li>
+      <li>Checking whether you are at the venue when you post or rate a dish, so that the rating can be marked as made there.</li>
+    </ul>
+    <p>And this is how we handle it:</p>
     <ul>
       <li>The permission is optional. If you decline it you can still use the app and find the venue by typing its name.</li>
-      <li>Your location is used at the moment of the search and sent to Google Places to get the list of nearby venues.</li>
-      <li>We do not store your location or build a history of where you have been.</li>
+      <li>It is only read while you are using the app, never in the background. When you search for nearby venues it is sent to Google Places to get the list.</li>
+      <li>We do not store your location on our servers or build a history of where you have been. Your phone remembers the venues you have passed through so that, for 24 hours, it can tell that a rating was made there; that list never leaves the phone.</li>
+      <li>The rating itself only records whether it was made at the venue or not.</li>
       <li>What is stored is the venue you pick and its city, because they are part of the dish you post and are shown publicly.</li>
     </ul>
   </section>
@@ -63,13 +72,13 @@
       <li>Show your profile and the dishes you have posted in the app.</li>
       <li>Let other users see your ratings and photos.</li>
       <li>Work out the dish ranking for your city and the weekly league.</li>
-      <li>Send you notifications about likes and ratings on your dishes.</li>
+      <li>Send you notifications about your activity: likes, ratings and comments on your dishes, new followers, dishes from people you follow, the review of your photos, your level and the league.</li>
       <li>Spot crashes and understand which parts of the app are used, so we can improve it.</li>
     </ul>
     <p>If you live in the European Economic Area or the United Kingdom, the GDPR requires us to tell you what we rely on legally for each of those uses:</p>
     <ul>
       <li>Performance of a contract (Art. 6(1)(b)): your account, your profile, and posting dishes, ratings and comments. Without processing that data we cannot provide the service you are asking us for.</li>
-      <li>Your consent (Art. 6(1)(a)): location, notifications, access to your camera and your photos. You give these yourself and can withdraw them whenever you want, from your Android settings.</li>
+      <li>Your consent (Art. 6(1)(a)): location and notifications. You give these yourself and can withdraw them whenever you want, from your Android settings. The app has no access to your camera or your gallery: it only receives the photo you choose.</li>
       <li>Legitimate interests (Art. 6(1)(f)): spotting crashes, preventing abuse, and understanding in aggregate how the app is used so we can improve it. You can object by writing to <a href="mailto:foodranker.app@gmail.com">foodranker.app@gmail.com</a>.</li>
     </ul>
     <p>Withdrawing consent does not affect what we did lawfully before you withdrew it.</p>
@@ -116,15 +125,17 @@
 
   <section>
     <h2>8. Security</h2>
-    <p>We take reasonable steps to protect your information. Access to your account is protected by Google Sign-In, and data that only the server should write (scores, XP, level and badges) cannot be changed from the app. Even so, no system is completely secure.</p>
+    <p>We take reasonable steps to protect your information. Access to your account is handled by Firebase Authentication, from Google, and data that only the server should write (scores, XP, level and badges) cannot be changed from the app. Even so, no system is completely secure.</p>
   </section>
 
   <section>
     <h2>9. Keeping and deleting data</h2>
     <p>We keep your data for as long as your account is active.</p>
     <ul>
-      <li>You can delete any dish or rating you have posted at any time.</li>
+      <li>You can delete any dish or comment you have posted at any time. A rating can be edited but not deleted on its own: it goes with the dish or with your account.</li>
       <li>You can delete your account from your profile. Doing so removes your profile, your dishes, your ratings, your comments and your saved items.</li>
+      <li>What you delete disappears from the app straight away, but it may remain for up to 14 more days in our backups. These delete themselves and are only used to restore the service after a failure.</li>
+      <li>Notices that other people have already received about your activity may keep your name, and internal counters, such as likes, an identifier without your name. If you want us to remove them, write to us.</li>
       <li>Crash reports and usage analytics are anonymous or aggregated and may be kept for as long as Firebase retains them.</li>
     </ul>
   </section>
@@ -135,7 +146,7 @@
     <ul>
       <li>Access your data and correct your profile from the app.</li>
       <li>Withdraw location or notification permission from the Android settings.</li>
-      <li>Delete the dishes and ratings you have posted.</li>
+      <li>Delete the dishes and comments you have posted, and correct your ratings.</li>
       <li>Delete your account and all your data from your profile, or by writing to: <a href="mailto:foodranker.app@gmail.com">foodranker.app@gmail.com</a></li>
     </ul>
     <p>If you live in the European Economic Area or the United Kingdom, you also have the right to request a copy of your data, to object to its processing and to lodge a complaint with your data protection authority: the AEPD in Spain, the ICO in the United Kingdom.</p>
@@ -158,7 +169,7 @@
   </section>
 
   <footer>
-    <p>&copy; 2026 FoodRanker &middot; <a href="terms-en.html">Terms of Service</a></p>
+    <p>&copy; 2027 FoodRanker &middot; <a href="terms-en.html">Terms of Service</a></p>
   </footer>
 </main>
 </body>

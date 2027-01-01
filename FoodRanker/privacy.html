@@ -23,7 +23,7 @@
 
 <main>
   <h1>Política de Privacidad</h1>
-  <p class="updated">Última actualización: noviembre 2026</p>
+  <p class="updated">Última actualización: enero 2027</p>
 
   <section>
     <h2>0. Quién es responsable de tus datos</h2>
@@ -35,10 +35,12 @@
     <h2>1. Información que recopilamos</h2>
     <p>Al usar FoodRanker recopilamos:</p>
     <ul>
-      <li>Datos de tu cuenta de Google (nombre, dirección de correo y foto de perfil) al iniciar sesión.</li>
+      <li>Los datos de tu cuenta: nombre, dirección de correo y foto de perfil si entras con Google; nombre, correo y contraseña si te registras con correo. La contraseña la gestiona Firebase y nosotros no podemos verla.</li>
+      <li>Lo que añades a tu perfil, como tu ciudad, una descripción o tu web.</li>
       <li>Fotos que subes voluntariamente de platos de comida.</li>
       <li>Valoraciones, comentarios y el nombre y dirección del local que indicas al publicar un plato.</li>
-      <li>Tu ubicación aproximada o precisa, solo si nos das permiso y solo mientras buscas locales cercanos (ver el punto 2).</li>
+      <li>Tu actividad en la app: me gusta, a quién sigues, platos guardados, listas, invitaciones, reportes y usuarios bloqueados.</li>
+      <li>Tu ubicación aproximada o precisa, solo si nos das permiso y solo en los momentos que explica el punto 2.</li>
       <li>Un identificador del dispositivo para enviarte notificaciones (token de Firebase Cloud Messaging).</li>
       <li>El idioma de tu dispositivo, para escribirte las notificaciones en él.</li>
       <li>Datos de uso y de diagnóstico: pantallas visitadas, eventos básicos e informes de fallos.</li>
@@ -47,11 +49,18 @@
 
   <section>
     <h2>2. Ubicación</h2>
-    <p>FoodRanker pide permiso de ubicación con un único fin: encontrar los locales que tienes cerca cuando publicas un plato, para que no tengas que escribir la dirección a mano.</p>
+    <p>FoodRanker usa tu ubicación para tres cosas:</p>
+    <ul>
+      <li>Encontrar los locales que tienes cerca cuando publicas un plato, para que no tengas que escribir la dirección a mano.</li>
+      <li>Enseñarte los platos ya puntuados cerca de ti.</li>
+      <li>Comprobar si estás en el local cuando publicas o valoras un plato, para marcar esa valoración como hecha allí.</li>
+    </ul>
+    <p>Y así la tratamos:</p>
     <ul>
       <li>El permiso es opcional. Si lo rechazas, puedes seguir usando la app y buscar el local escribiendo su nombre.</li>
-      <li>La ubicación se usa en el momento de la búsqueda y se envía a Google Places para obtener la lista de locales cercanos.</li>
-      <li>No guardamos tu ubicación ni construimos un historial de dónde has estado.</li>
+      <li>Solo se consulta mientras usas la app, nunca en segundo plano. Cuando buscas locales cercanos se envía a Google Places para obtener la lista.</li>
+      <li>No guardamos tu ubicación en nuestros servidores ni construimos un historial de dónde has estado. Tu móvil recuerda los locales por los que has pasado para reconocer, durante 24 horas, que una valoración se hizo allí; esa lista no sale del teléfono.</li>
+      <li>En la valoración solo se guarda si se hizo en el local o no.</li>
       <li>Lo que sí queda guardado es el local que tú eliges y la ciudad de ese local, porque son parte del plato que publicas y se muestran públicamente.</li>
     </ul>
   </section>
@@ -63,13 +72,13 @@
       <li>Mostrar tu perfil y tus platos publicados en la app.</li>
       <li>Permitir que otros usuarios vean tus valoraciones y fotos.</li>
       <li>Calcular el ranking de platos de tu ciudad y la liga semanal.</li>
-      <li>Enviarte notificaciones sobre likes y valoraciones en tus platos.</li>
+      <li>Enviarte notificaciones sobre tu actividad: me gusta, valoraciones y comentarios en tus platos, seguidores nuevos, platos de la gente que sigues, la revisión de tus fotos, tu nivel y la liga.</li>
       <li>Detectar fallos y entender qué partes de la app se usan, para mejorarla.</li>
     </ul>
     <p>Si resides en el Espacio Económico Europeo o en el Reino Unido, el RGPD nos obliga a decirte en qué nos basamos legalmente para cada uno de esos usos:</p>
     <ul>
       <li>Ejecución del contrato (art. 6.1.b): tu cuenta, tu perfil y la publicación de platos, valoraciones y comentarios. Sin tratar esos datos no podemos prestarte el servicio que nos pides.</li>
-      <li>Tu consentimiento (art. 6.1.a): la ubicación, las notificaciones, el acceso a la cámara y a tus fotos. Los das tú y puedes retirarlos cuando quieras, desde los ajustes de Android.</li>
+      <li>Tu consentimiento (art. 6.1.a): la ubicación y las notificaciones. Los das tú y puedes retirarlos cuando quieras, desde los ajustes de Android. La app no tiene acceso a tu cámara ni a tu galería: solo recibe la foto que eliges.</li>
       <li>Interés legítimo (art. 6.1.f): detectar fallos, prevenir abusos y entender de forma agregada cómo se usa la app para mejorarla. Puedes oponerte escribiendo a <a href="mailto:foodranker.app@gmail.com">foodranker.app@gmail.com</a>.</li>
     </ul>
     <p>Retirar un consentimiento no afecta a lo que hicimos legalmente antes de que lo retiraras.</p>
@@ -116,15 +125,17 @@
 
   <section>
     <h2>8. Seguridad</h2>
-    <p>Tomamos medidas razonables para proteger tu información. El acceso a tu cuenta está protegido por Google Sign-In, y los datos que solo debe escribir el servidor (puntuaciones, XP, nivel y distintivos) no se pueden modificar desde la app. Aun así, ningún sistema es infalible.</p>
+    <p>Tomamos medidas razonables para proteger tu información. El acceso a tu cuenta lo gestiona Firebase Authentication, de Google, y los datos que solo debe escribir el servidor (puntuaciones, XP, nivel y distintivos) no se pueden modificar desde la app. Aun así, ningún sistema es infalible.</p>
   </section>
 
   <section>
     <h2>9. Conservación y eliminación de datos</h2>
     <p>Conservamos tus datos mientras tengas la cuenta activa.</p>
     <ul>
-      <li>Puedes borrar cualquier plato o valoración que hayas publicado en cualquier momento.</li>
+      <li>Puedes borrar cualquier plato o comentario que hayas publicado en cualquier momento. Una valoración se puede editar, pero no borrar por separado: se borra con el plato o con tu cuenta.</li>
       <li>Puedes eliminar tu cuenta desde tu perfil. Al hacerlo se borran tu perfil, tus platos, tus valoraciones, tus comentarios y tus guardados.</li>
+      <li>Lo que borras desaparece de la app al momento, pero puede permanecer hasta 14 días más en las copias de seguridad. Se borran solas y solo se usan para recuperar el servicio si hay un fallo.</li>
+      <li>Los avisos que otras personas ya recibieron por tu actividad pueden conservar tu nombre, y los contadores internos, como los me gusta, un identificador sin tu nombre. Si quieres que los quitemos, escríbenos.</li>
       <li>Los informes de fallos y las estadísticas de uso son anónimos o agregados y pueden conservarse según los plazos de Firebase.</li>
     </ul>
   </section>
@@ -135,7 +146,7 @@
     <ul>
       <li>Acceder a tus datos y corregir tu perfil desde la app.</li>
       <li>Retirar el permiso de ubicación o de notificaciones desde los ajustes de Android.</li>
-      <li>Eliminar los platos y valoraciones que hayas publicado.</li>
+      <li>Eliminar los platos y comentarios que hayas publicado, y corregir tus valoraciones.</li>
       <li>Eliminar tu cuenta y todos tus datos desde tu perfil, o escribiendo a: <a href="mailto:foodranker.app@gmail.com">foodranker.app@gmail.com</a></li>
     </ul>
     <p>Si resides en el Espacio Económico Europeo o en el Reino Unido, tienes además derecho a solicitar una copia de tus datos, a oponerte a su tratamiento y a presentar una reclamación ante tu autoridad de protección de datos: la AEPD en España, la ICO en el Reino Unido.</p>
@@ -158,7 +169,7 @@
   </section>
 
   <footer>
-    <p>&copy; 2026 FoodRanker &middot; <a href="terms.html">Términos de Servicio</a></p>
+    <p>&copy; 2027 FoodRanker &middot; <a href="terms.html">Términos de Servicio</a></p>
   </footer>
 </main>
 </body>
